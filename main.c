@@ -26,7 +26,7 @@ int main(){
     case 1:
         // lost_report();
         break;
-    case 4:
+    case 5:
       
       face();
     default:
