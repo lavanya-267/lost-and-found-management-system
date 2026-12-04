@@ -12,54 +12,11 @@ struct Item
     char type[20];
     char status[20];
 };
-void  face();
-void report();
 
 struct Item reports[100];
 int count = 0;
 int id=1;
-int choice;
 
-
-
-int main(){
-    int act=1;
-    while (act)
-    {
-        face();
-
-        switch (choice) {
-            case 1:
-                report();
-                break;
-            case 2:
-                
-                break;
-            case 5:
-                act = 0;
-                printf("Exiting...\n");
-                break;
-            default:
-                printf("Invalid option or not yet implemented.\n");
-                break;
-        }
-    }
-    
-    
-    return 0;
-}
-
-void face(){
-    printf("\nWelcome to Lost and Found Management System\n");
-    printf("=============================================\n");
-    printf("1.  report\n");
-    printf("2. search item\n");
-    printf("3. update status\n");
-    printf("4. display records\n");
-    printf("5. Exit\n");
-    printf("Select an option: ");
-    scanf("%d", &choice);
-}
 void report()
 {
     int item_type;
@@ -108,4 +65,8 @@ void report()
     count++;
     id++;
 
+}
+
+int main(){
+    return 0;
 }
